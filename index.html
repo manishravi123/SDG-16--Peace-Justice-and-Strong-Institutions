@@ -1,0 +1,168 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+   <title>SDG 16 – Educational & Legal Portal</title> 
+   <style> 
+        
+       body { 
+           background: #0A1A2F; 
+           color: #F0F4F8;       
+           font-family: Arial, sans-serif; 
+           text-align: center; 
+           margin: 0; 
+           padding: 0; 
+       } 
+ 
+        
+       nav { 
+           background: #112B4E; 
+           padding: 15px 0; 
+           box-shadow: 0 4px 15px rgba(0,0,0,0.3); 
+            
+            
+            
+       } 
+ 
+       nav ul { 
+           list-style: none; 
+           display: flex; 
+           justify-content: center; 
+           gap: 40px; 
+           margin: 0; 
+           padding: 0; 
+       } 
+ 
+       nav ul li a { 
+           text-decoration: none; 
+           color: #66CCFF; 
+           font-weight: 600; 
+           padding: 8px 16px; 
+           border-radius: 6px; 
+           transition: 0.3s; 
+       } 
+ 
+       nav ul li a:hover { 
+           background-color: rgba(102, 204, 255, 0.2); 
+           color: #FFFFFF; 
+       } 
+ 
+        
+       h1 { 
+           color: #66CCFF; 
+           font-size: 36px; 
+           margin-top: 30px; 
+           margin-bottom: 10px; 
+           text-transform: uppercase; 
+           letter-spacing: 1px; 
+           font-weight: 600; 
+       } 
+ 
+       h3 { 
+           color: #C0D9F2; 
+           margin-bottom: 40px; 
+           font-weight: 400; 
+       } 
+ 
+       h2 { 
+           color: #99CCFF; 
+           margin-bottom: 20px; 
+           font-size: 28px; 
+       } 
+ 
+        
+       .content { 
+           background: rgba(255, 255, 255, 0.05); 
+           padding: 30px; 
+           width: 80%; 
+           margin: 20px auto; 
+           border-radius: 10px; 
+           box-shadow: 0 0 25px rgba(0, 0, 0, 0.3); 
+       } 
+ 
+       p { 
+           font-size: 18px; 
+           line-height: 1.6; 
+           color: #C0D9F2; 
+       } 
+ 
+       .img { 
+           margin-top: 20px; 
+           border: 3px solid #66CCFF; 
+           border-radius: 10px; 
+           box-shadow: 0 0 25px rgba(102, 204, 255, 0.5); 
+           transition: 0.3s; 
+       } 
+       .img:hover { 
+            transform: scale(1.08); 
+        } 
+ 
+        
+       button { 
+           background-color: #66CCFF; 
+           color: #0A1A2F; 
+           border: none; 
+           padding: 12px 20px; 
+           margin: 10px; 
+           border-radius: 8px; 
+           cursor: pointer; 
+           font-weight: 600; 
+           transition: 0.3s; 
+           transition: 0.4s; 
+       } 
+ 
+       button:hover { 
+           background-color: #99CCFF; 
+           color: #0A1A2F; 
+           box-shadow: 0 4px 15px rgba(102,204,255,0.3); 
+           transform: scale(1.08); 
+       } 
+   </style> 
+</head> 
+<body> 
+    <header> 
+<h1>SDG 16: Peace, Justice & Strong Institutions</h1> 
+</header> 
+<nav> 
+    <ul> 
+        <li><a href="index.html">Home</a></li> 
+        <li><a href="sdg.html">SDG Mapping</a></li> 
+        <li><a href="vision and mission.html">Vision & Mission</a></li> 
+        <li><a href="benefits.html">Benefits</a></li> 
+        <li><a href="registration.html">Registration</a></li> 
+        <li><a href="faq.html">FAQ</a></li> 
+    </ul> 
+</nav> 
+ 
+<section> 
+    
+    <h3>Educational and Legal Awareness Portal</h3> 
+</section> 
+ 
+<section class="content"> 
+    <h1><b>Welcome to the Portal</b></h1> 
+    <p>This portal provides legal awareness and educational resources 
+to promote justice, equality, and strong institutions. Learn about 
+rights, laws, and SDG 16 initiatives.</p> 
+    <img 
+src="https://i.pinimg.com/736x/3a/50/8b/3a508b28ceae44c88a522154fb85812
+ 3.jpg" style="width:400px;height:400px;" class="img"> 
+    <img 
+src="https://ec.europa.eu/eurostat/statistics-explained/images/thumb/4/
+ 43/SDG_16_tachometer_2025.png/400px-SDG_16_tachometer_2025.png" 
+style="width:400px;height:400px;" class="img"> 
+    <div> 
+        <button onclick="showMessage()">Know More</button> 
+        <button onclick="showInfo()">Show Information</button> 
+    </div> 
+    <p id="displayArea"></p> 
+</section> 
+ 
+<script> 
+function showMessage() { 
+    alert("SDG 16 focuses on Peace, Justice and Strong Institutions!"); 
+} 
+ 
+function showInfo() { 
+    document.getElementById("displayArea").textContent = "It aims to reduce violence, protect human rights, fight corruption, strengthen laws, and ensure that governments operate fairly and openly. Strong institutions and justice systems are essential for stability, development, and equal opportunities in society.A Legal Rights and Educational Portal is an online platform designed to spread legal awareness and provide easy access to educational resources. It helps people understand their basic rights, important laws, and government schemes, while also offering learning materials, tutorials, and support services. The portal empowers citizens by giving them reliable information, guidance, and tools to seek justice and improve their knowledge."; 
+} 
+</script> 

@@ -1,0 +1,162 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, 
+initial-scale=1.0"> 
+    <title>FAQ – SDG 16 Portal</title> 
+ 
+    <style> 
+        body { 
+            background: #0A1A2F; 
+            color: #F0F4F8; 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            text-align: center; 
+        } 
+ 
+        nav { 
+            background: #112B4E; 
+            padding: 15px 0; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3); 
+        } 
+ 
+        nav ul { 
+            list-style: none; 
+            display: flex; 
+            justify-content: center; 
+            gap: 40px; 
+            margin: 0; 
+            padding: 0; 
+        } 
+ 
+        nav ul li a { 
+            text-decoration: none; 
+            color: #66CCFF; 
+            font-weight: 600; 
+            padding: 8px 16px; 
+            border-radius: 6px; 
+            transition: 0.3s; 
+        } 
+ 
+        nav ul li a:hover { 
+            background-color: rgba(102, 204, 255, 0.2); 
+            color: #FFFFFF; 
+        } 
+ 
+        h2 { 
+            color: #66CCFF; 
+            margin-top: 30px; 
+            margin-bottom: 20px; 
+            font-size: 32px; 
+        } 
+ 
+        .faq-section { 
+            width: 80%; 
+            max-width: 800px; 
+            margin: 20px auto 40px auto; 
+            background: rgba(255, 255, 255, 0.05); 
+            padding: 25px 30px; 
+            border-radius: 12px; 
+            box-shadow: 0 0 25px rgba(0,0,0,0.3); 
+            border: 2px solid rgba(102, 204, 255, 0.25); 
+            text-align: left; 
+        } 
+ 
+        .faq-item { 
+            margin-bottom: 15px; 
+        } 
+ 
+        .faq-question { 
+            cursor: pointer; 
+            padding: 12px; 
+            font-weight: 600; 
+            background: rgba(102,204,255,0.1); 
+            border-radius: 8px; 
+            transition: 0.3s; 
+        } 
+ 
+        .faq-question:hover { 
+            background: rgba(102,204,255,0.2); 
+        } 
+ 
+        .faq-answer { 
+            display: none; 
+            padding: 10px 15px; 
+            margin-top: 5px; 
+            background: rgba(255,255,255,0.05); 
+            border-left: 3px solid #66CCFF; 
+            border-radius: 5px; 
+            color: #C0D9F2; 
+        } 
+    </style> 
+</head> 
+<body> 
+ 
+<nav> 
+    <ul> 
+        <li><a href="index.html">Home</a></li> 
+        <li><a href="sdg.html">SDG Mapping</a></li> 
+        <li><a href="vision and mission.html">Vision & Mission</a></li> 
+        <li><a href="benefits.html">Benefits</a></li> 
+        <li><a href="registration.html">Registration</a></li> 
+        <li><a href="faq.html">FAQ</a></li> 
+    </ul> 
+</nav> 
+ 
+<h2>Frequently Asked Questions (FAQ)</h2> 
+ 
+<section class="faq-section"> 
+ 
+    <div class="faq-item"> 
+        <div class="faq-question">What is SDG 16?</div> 
+        <div class="faq-answer"> 
+            SDG 16 focuses on promoting peaceful and inclusive 
+societies, providing access to justice, and building accountable 
+institutions at all levels. 
+        </div> 
+    </div> 
+ 
+    <div class="faq-item"> 
+        <div class="faq-question">How can I access legal 
+resources?</div> 
+        <div class="faq-answer"> 
+            You can access legal resources through our portal under the 
+Resources section, which includes guides, PDFs, and government scheme 
+information. 
+        </div> 
+    </div> 
+ 
+    <div class="faq-item"> 
+        <div class="faq-question">Is registration required?</div> 
+        <div class="faq-answer"> 
+            Yes, registration allows you to get updates, access more 
+educational content, and participate in programs offered by the portal. 
+        </div> 
+    </div> 
+ 
+    <div class="faq-item"> 
+        <div class="faq-question">Are the educational materials 
+free?</div> 
+        <div class="faq-answer"> 
+            Absolutely! All educational content on this portal is free 
+and available to anyone interested in learning about legal rights and 
+civic awareness. 
+        </div> 
+    </div> 
+ 
+</section> 
+ 
+<script> 
+    const questions = document.querySelectorAll('.faq-question'); 
+questions.forEach(q => { 
+q.addEventListener('click', () => { 
+const answer = q.nextElementSibling; 
+answer.style.display = answer.style.display === 'block' ? 
+'none' : 'block'; 
+}); 
+}); 
+</script> 
+</body> 
+</html> 
